@@ -4,6 +4,10 @@ A one-screen **Corporate Client 360** for relationship managers, built on the st
 
 The view covers identity, wallet and exposure, credit facilities, deposits, lender positions, borrower hierarchy, deals, cross-sell, news, notifications and the coverage team.
 
+![Corporate Client 360 for ADNOC](docs/client360-overview.png)
+
+*The Client 360 tab for the seeded ADNOC account.*
+
 ## What is in the solution
 
 `FSICorporateClient360` (publisher prefix `fsi_`, version 1.0.0.0)
