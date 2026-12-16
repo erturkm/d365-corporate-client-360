@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{ce43368d-d057-499d-a0b3-e7fbbc331941}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form showImage="false" shownavigationbar="true" maxWidth="1920" headerdensity="HighWithControls">
+      <ancestor id="{8448b78f-8f42-454e-8e2a-f8196b0419af}" />
+      <tabs>
+        <tab name="tab_360" id="d922d57b-ec18-4604-9dfd-fd4e7bff81d7" IsUserDefined="0" locklevel="0" showlabel="true" labelid="{8f48b88f-d9f3-4ac0-a3b7-99a4997f19be}">
+          <labels>
+            <label description="Client 360" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="sec_360" id="07f0a10c-836b-48b3-97b0-3aa61598cde3" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" labelid="{1754ba30-4370-4e76-8394-ccb647546b57}">
+                  <labels>
+                    <label description="Client 360" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{c43c2478-cc58-4a59-a3ff-046530688ada}" showlabel="false" rowspan="20" colspan="1" auto="false" locklevel="0">
+                        <labels>
+                          <label description="Client 360" languagecode="1033" />
+                        </labels>
+                        <control id="{2a50be99-fb62-4332-9e07-97b7c971c9fc}" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="fsi_customer360view" disabled="false" uniqueid="{2a50be99-fb62-4332-9e07-97b7c971c9fc}" />
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="tab_demodata" id="6c71be54-7543-4241-b469-2a9da13783bf" IsUserDefined="0" locklevel="0" showlabel="true">
+          <labels>
+            <label description="Demo Data" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="tab_2_section_1" id="f4c30d3c-4d95-4c95-b06f-85ab8e87301d" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="New Section" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell rowspan="29" id="{968b7ccc-270b-4185-8cf7-da8a9985f53c}" showlabel="false" colspan="1" auto="true">
+                        <labels>
+                          <label description="ADNOC Demo Data" languagecode="1033" />
+                        </labels>
+                        <control id="WebResource_adnocdemodata" classid="{9FDF5F91-88B1-47F4-AD53-C11EFC01A01D}">
+                          <parameters>
+                            <Url>fsi_/client360/adnocdemodata.html</Url>
+                            <PassParameters>false</PassParameters>
+                            <Security>false</Security>
+                            <Scrolling>no</Scrolling>
+                            <Border>false</Border>
+                            <ShowOnMobileClient>false</ShowOnMobileClient>
+                            <WebResourceId>{691b6c43-13f9-f111-a2d0-7c1e527358f1}</WebResourceId>
+                          </parameters>
+                        </control>
+                        <events>
+                          <event name="onload" application="false" active="false" />
+                        </events>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <controlDescriptions>
+        <controlDescription forControl="{2a50be99-fb62-4332-9e07-97b7c971c9fc}">
+          <customControl formFactor="2" name="fsi_FSI.FabClient360">
+            <parameters>
+              <accentColor static="true" type="SingleLine.Text">#0F3B73</accentColor>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="fsi_FSI.FabClient360">
+            <parameters>
+              <accentColor static="true" type="SingleLine.Text">#0F3B73</accentColor>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="fsi_FSI.FabClient360">
+            <parameters>
+              <accentColor static="true" type="SingleLine.Text">#0F3B73</accentColor>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+      <header id="{ba43e72a-853b-4396-a6b2-e887fa1c587a}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{91f0e554-0901-45c7-8af4-09337f42ed6c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{5ee42791-b050-420a-a34f-217daeb39d95}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{8764b230-e940-483d-8b3c-35a1fd6d17d9}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{37abd0bb-4d0c-43d6-968e-c68c8835a6ae}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{59e447d8-45c9-49a3-944f-e6abcceb1e6c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{3fa80ef0-7829-4962-bad6-62c6dba4122c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e82479a7-ac24-466d-be03-2fde415c9be4}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="FSI Client 360" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Test description update" languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

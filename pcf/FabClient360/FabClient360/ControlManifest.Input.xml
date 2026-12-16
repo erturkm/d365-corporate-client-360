@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="FSI" constructor="FabClient360" version="1.0.1"
+           display-name-key="FSI Client 360"
+           description-key="Corporate Customer 360 – Identity, Wallet, Exposure, Risk, Relationship and Commercial in one view"
+           control-type="standard">
+    <external-service-usage enabled="false" />
+    <property name="boundField"
+              display-name-key="Bound Field"
+              description-key="Multiline text field this control binds to (kept for save). Render is independent of the value."
+              of-type="Multiple"
+              usage="bound"
+              required="true" />
+    <property name="accentColor"
+              display-name-key="Accent Color"
+              of-type="SingleLine.Text"
+              usage="input"
+              required="false"
+              default-value="#0F3B73" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css  path="css/FabClient360.css" order="1" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+      <uses-feature name="Utility" required="true" />
+      <uses-feature name="Navigation" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

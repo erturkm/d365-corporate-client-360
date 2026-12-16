@@ -1,0 +1,4 @@
+node_modules/
+obj/
+out/
+.DS_Store
